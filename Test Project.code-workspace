@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../Test Project"
+		},
+		{
+			"name": "esp32-freertos-project",
+			"path": "."
+		}
+	],
+	"settings": {}
+}
